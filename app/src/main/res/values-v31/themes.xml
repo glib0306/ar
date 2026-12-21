@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ always shows a system splash first; tint it to blend into the poster screen. -->
+    <style name="Theme.AARIS.Splash" parent="Theme.AARIS.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:statusBarColor">#0071D3</item>
+        <item name="android:navigationBarColor">#00221A</item>
+        <item name="android:windowSplashScreenBackground">#00221A</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>

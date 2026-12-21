@@ -1,0 +1,3 @@
+Bundled with AARIS. MobileNetV2 (ImageNet weights) with a 39-class head: 38 leaf diseases or healthy leaves of 14 crops (apple, blueberry, cherry, corn, grape, orange, peach, bell pepper, potato, raspberry, soybean, squash, strawberry, tomato) plus "no leaf".
+Test accuracy on held-out PlantVillage photos: 96.4 % (5,544 photos).
+Limits: PlantVillage photos show one leaf on a plain background in good light. Field photos with several leaves, soil, shade or other crops will be recognised less reliably, and crops or diseases outside the list are forced into the nearest class. Treat the answer as a suggestion and confirm it in the field or with an extension officer.

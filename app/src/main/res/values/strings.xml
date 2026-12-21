@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AARIS</string>
+    <string name="app_full_name">Agricultural AR Intelligence System</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="pin">PIN</string>
+    <string name="login">Log in</string>
+    <string name="login_with_pin">Use PIN instead</string>
+    <string name="login_with_password">Use password instead</string>
+    <string name="biometric_unlock">Unlock with fingerprint or face</string>
+    <string name="offline_note">Works fully offline. Your data stays on this device.</string>
+    <string name="ai_disclaimer">AI results are potential identifications, not confirmed diagnoses. Confirm in the field or with an expert.</string>
+    <string name="add">Add</string>
+    <string name="empty_list">Nothing recorded yet.</string>
+    <string name="ask_hint">Ask about crops, soil, pests, your fields…</string>
+    <string name="send">Send</string>
+</resources>

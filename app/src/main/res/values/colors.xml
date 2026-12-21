@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_900">#1B5E20</color>
+    <color name="green_700">#2E7D32</color>
+    <color name="green_500">#4CAF50</color>
+    <color name="green_200">#A5D6A7</color>
+    <color name="green_50">#E8F5E9</color>
+    <color name="soil_700">#6D4C41</color>
+    <color name="soil_200">#D7CCC8</color>
+    <color name="launcher_bg">#0B2E17</color>
+
+    <!-- "Field night" palette used by the dark theme (default, matches the design mockups) -->
+    <color name="field_bg">#061A0C</color>
+    <color name="field_surface">#0C2715</color>
+    <color name="field_surface_high">#123620</color>
+    <color name="field_glow">#3DDC5A</color>
+    <color name="field_glow_dim">#2A9C45</color>
+    <color name="field_on_glow">#03210B</color>
+    <color name="field_container">#17682B</color>
+    <color name="field_text">#F1FFF2</color>
+    <color name="field_text_dim">#B9D8BE</color>
+    <color name="field_amber">#FFD54F</color>
+    <color name="field_alert">#FF5252</color>
+</resources>

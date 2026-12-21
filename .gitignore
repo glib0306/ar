@@ -1,0 +1,17 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+captures/
+*.keystore
+*.jks
+
+# Release signing key and its passwords: never share or commit
+signing/
+keystore.properties
+
+# Python caches and document build intermediates
+__pycache__/
+docs/src/*.html

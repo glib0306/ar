@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark "field night" theme: deep green surfaces with glowing green accents. -->
+    <style name="Theme.AARIS" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/field_glow</item>
+        <item name="colorOnPrimary">@color/field_on_glow</item>
+        <item name="colorPrimaryContainer">@color/field_container</item>
+        <item name="colorOnPrimaryContainer">@color/field_text</item>
+        <item name="colorSecondary">@color/field_amber</item>
+        <item name="colorOnSecondary">#2A1F00</item>
+        <item name="colorSecondaryContainer">@color/field_container</item>
+        <item name="colorOutline">@color/field_glow_dim</item>
+        <item name="colorSurface">@color/field_surface</item>
+        <item name="colorSurfaceVariant">@color/field_surface_high</item>
+        <item name="colorOnSurface">@color/field_text</item>
+        <item name="colorOnSurfaceVariant">@color/field_text_dim</item>
+        <item name="android:colorBackground">@color/field_bg</item>
+        <item name="colorOnBackground">@color/field_text</item>
+        <item name="android:windowBackground">@color/field_bg</item>
+        <item name="android:textColorPrimary">@color/field_text</item>
+        <item name="android:textColorSecondary">@color/field_text_dim</item>
+        <item name="colorError">@color/field_alert</item>
+        <item name="android:statusBarColor">@color/field_bg</item>
+        <item name="android:navigationBarColor">@color/field_bg</item>
+        <item name="actionBarStyle">@style/Widget.AARIS.ActionBar</item>
+        <item name="materialCardViewStyle">@style/Widget.AARIS.Card</item>
+        <item name="bottomNavigationStyle">@style/Widget.AARIS.BottomNav</item>
+    </style>
+
+    <style name="Widget.AARIS.ActionBar" parent="Widget.Material3.ActionBar.Solid">
+        <item name="background">@color/field_bg</item>
+        <item name="titleTextStyle">@style/TextAppearance.AARIS.ActionBarTitle</item>
+    </style>
+
+    <style name="TextAppearance.AARIS.ActionBarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/field_glow</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

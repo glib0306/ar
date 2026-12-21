@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AARIS" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/green_700</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/green_50</item>
+        <item name="colorOnPrimaryContainer">@color/green_900</item>
+        <item name="colorSecondary">@color/soil_700</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">@color/green_200</item>
+        <item name="colorOutline">@color/green_500</item>
+        <item name="android:statusBarColor">@color/green_900</item>
+        <item name="materialCardViewStyle">@style/Widget.AARIS.Card</item>
+        <item name="bottomNavigationStyle">@style/Widget.AARIS.BottomNav</item>
+    </style>
+
+    <style name="Widget.AARIS.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="strokeColor">?attr/colorOutline</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Widget.AARIS.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemActiveIndicatorStyle">@style/Widget.AARIS.NavIndicator</item>
+    </style>
+
+    <style name="Widget.AARIS.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">?attr/colorPrimaryContainer</item>
+    </style>
+
+    <style name="Theme.AARIS.NoActionBar" parent="Theme.AARIS">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.AARIS.Fullscreen" parent="Theme.AARIS.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:statusBarColor">#000000</item>
+    </style>
+
+    <style name="Theme.AARIS.Splash" parent="Theme.AARIS.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:statusBarColor">#0071D3</item>
+        <item name="android:navigationBarColor">#00221A</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
